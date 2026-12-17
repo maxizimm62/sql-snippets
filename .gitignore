@@ -1,0 +1,5 @@
+# maxizimm62/sql-snippets
+.direnv/
+.DS_Store
+*.db
+*.sqlite
